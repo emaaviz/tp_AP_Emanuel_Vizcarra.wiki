@@ -1,0 +1,1 @@
+El equipo requiere generar una base de datos para el sistema, para guardar datos de los clientes 
